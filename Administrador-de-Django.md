@@ -16,12 +16,14 @@ Se le pude asignar un _Name_, _Description_ y una opción de _Is critical_.
 
 ## Map
 El módulo Map es uno de los más importantes ya que permite administrar los barrios, sensores, sitios etc. Los cuales veremos a continuación:
-
+(Nota: Siga la siguiente secuencia para crear)
 ### Neighborhoods
-Los barrios
-### Assets
+Los barrios se pueden crear ingresando en nombre solamente.
 
 ### Places
+Los sitios pueden ser una apartamento, casa u oficina. Contiene información del propietario _Owner_, previamente creado; el barrio, el nombre del sitio y la url del mapa del sitio.
+### Assets
+
 
 ### Sensor status
 
