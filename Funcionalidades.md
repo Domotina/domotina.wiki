@@ -12,9 +12,10 @@ Con esto separamos los usuarios (Propietarios de los inmuebles) y los administra
 > "Please enter a correct username and password. Note that both fields may be case-sensitive.".
 
 # Mosaico de inmuebles*(Places) 
-
+Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento, casa u oficina.
 
 # Ver mapa del inmueble con eventos y alarmas 
+Cuando se cliquea el en sitio se muestra el mapa del sitio
 
 
 *Aplica solo para apartamento, casa u oficina.
