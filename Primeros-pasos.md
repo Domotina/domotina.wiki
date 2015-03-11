@@ -1,8 +1,20 @@
 ## Como Administrador
-Antes que nada se deben verifique que existen datos creados en la base de datos, sino debe crear los usuario y asignarle su apartamento/casa/oficina, bienes, tipos de sensores y sensores.
+Antes que nada se deben verifique que existen datos creados en la base de datos, sino debe crear los usuario y asignarle su apartamento/casa/oficina, bienes, tipos de sensores y sensores. Ver en [Map el orden de configuración](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#map).
 
 ## Como usuario (Propietario del inmueble)
-Debe loguearse con el usuario y contraseña que el administrador le creó, una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico de inmuebles (Place)
+Debe loguearse con el usuario y contraseña que el administrador le creó, una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico de inmuebles (Place), si no ve ningún sitio, por favor comuníquese con el administrador. 
+
+
+**Selección de un sitio**:
+
+
+Una vez seleccionado, se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
+
+
+**Nota**:
+
+Si ve algún dato erróneo o tiene dudas por favor comuníquese con el administrador.
+
 
 ## Como reportar Issues (Bugs)
 Para reportar Issues (Bugs) de Domotina puedes entrar a https://github.com/Domotina/domotina/issues?q=is%3Aopen+is%3Aissue el único requisito es tener una cuenta de GitHub.
