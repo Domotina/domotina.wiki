@@ -22,11 +22,20 @@ Los barrios se pueden crear ingresando en nombre solamente.
 
 ### Places
 Los sitios pueden ser una apartamento, casa u oficina. Contiene información del propietario _Owner_, previamente creado; el barrio, el nombre del sitio y la url del mapa del sitio.
+
 ### Assets
-
-
-### Sensor status
+Los bienes están asociados al sitio (_Place_), el nombre del bien y una descripción. Un ejemplo de un bien puede ser un Televisor, computador de escritorio, portátil etc.
 
 ### Sensor types
+Tipos de sensores, esta parte van los tipos de sensor que pueden ser por ejemplo, de movimiento, de luz, de poder etc. ademas de activarlos con _Enable_?. **Precaución**: Al desactivar un tipo de sensor desactiva a todos los sensores que corresponden a ese tipo de sensor.
+
+### Sensor status
+El estado del sensor depende del tipo de sensor se selecciona uno pre-existente,el campo _Icon _se coloca la URL del icono que representa ese estado, _Enable_? se chulea y el campo _Status_ toma solamente **UN ESTADO**, ejemplo si el sensor es de tipo _Luz_ entonces solo va a tener 2 estados: encendido y apagado. Entonces lo que se tendría que hacer es colocar en _Type_: Light en _Status_: On, en _Icon_: la URL que represente una imagen de algo encendido, el _Enabled_?: chuleado y el _Ref code_: para este caso seria 1.(Ver más de Ref code)
 
 ### Sensors
+
+
+## Código de Referencia para estados del sensor
+* Código 0:
+* Código 1:
+* Código 2:
