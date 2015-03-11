@@ -30,12 +30,12 @@ Los bienes están asociados al sitio (_Place_), el nombre del bien y una descrip
 Tipos de sensores, esta parte van los tipos de sensor que pueden ser por ejemplo, de movimiento, de luz, de poder etc. ademas de activarlos con _Enable_?. **Precaución**: Al desactivar un tipo de sensor desactiva a todos los sensores que corresponden a ese tipo de sensor.
 
 ### Sensor status
-El estado del sensor depende del tipo de sensor se selecciona uno pre-existente,el campo _Icon _se coloca la URL del icono que representa ese estado, _Enable_? se chulea y el campo _Status_ toma solamente **UN ESTADO**, ejemplo si el sensor es de tipo _Luz_ entonces solo va a tener 2 estados: encendido y apagado. Entonces lo que se tendría que hacer es colocar en _Type_: Light en _Status_: On, en _Icon_: la URL que represente una imagen de algo encendido, el _Enabled_?: chuleado y el _Ref code_: para este caso seria 1.(Ver más de Ref code)
+El estado del sensor depende del tipo de sensor se selecciona uno pre-existente,el campo _Icon _se coloca la URL del icono que representa ese estado, _Enable_? se chulea y el campo _Status_ toma solamente **UN ESTADO**, ejemplo si el sensor es de tipo _Luz_ entonces solo va a tener 2 estados: encendido y apagado. Entonces lo que se tendría que hacer es colocar en _Type_: Light en _Status_: On, en _Icon_: la URL que represente una imagen de algo encendido, el _Enabled_?: chuleado y el _Ref code_: para este caso seria 1.(Ver más de [Ref code](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#c%C3%B3digo-de-referencia-para-estados-del-sensor))
 
 ### Sensors
-
+El sensor depende del bien (_Assets_) creado con anterioridad y un tipo de sensor (_Sensor type_) pre-existente, se asigna un _Current status id_ con un numero entero, por default es 0, aquí viene la parte de la ubicación del sensor por coordenadas x,y. en el campo _Current X position in map_ y _Current Y position in map_ se digita las coordenadas que van muy de la mano con el mapa como referencia la posición (0,0) es la esquina superior izquierda.
 
 ## Código de Referencia para estados del sensor
-* Código 0:
-* Código 1:
-* Código 2:
+* Código 0: Representa Off, No y Unlocked (Para sensores de 2 estados)
+* Código 1: Representa On, Yes y Locked (Para sensores de 2 estados)
+* Código 2: Por definir. (Para sensores de más de 2 estados)
