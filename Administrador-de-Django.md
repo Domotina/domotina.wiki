@@ -34,6 +34,7 @@ El estado del sensor depende del tipo de sensor se selecciona uno pre-existente,
 
 ### Sensors
 El sensor depende del bien (_Assets_) creado con anterioridad y un tipo de sensor (_Sensor type_) pre-existente, se asigna un _Current status id_ con un numero entero, por default es 0, aquí viene la parte de la ubicación del sensor por coordenadas x,y. en el campo _Current X position in map_ y _Current Y position in map_ se digita las coordenadas que van muy de la mano con el mapa como referencia la posición (0,0) es la esquina superior izquierda.
+En _Current date_ es la fecha y hora que más actual que el sensor reportó algo, si es la primera vez que se pone en funcionamiento se puede colocar la fecha del día.
 
 ## Código de Referencia para estados del sensor
 * Código 0: Representa Off, No y Unlocked (Para sensores de 2 estados)
