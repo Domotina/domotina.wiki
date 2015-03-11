@@ -22,6 +22,9 @@ Los barrios se pueden crear ingresando en nombre solamente.
 
 ### Places
 Los sitios pueden ser una apartamento, casa u oficina. Contiene información del propietario _Owner_, previamente creado; el barrio, el nombre del sitio y la url del mapa del sitio.
+Notación: para oficinas es: Office y el número de la oficina: 201. Ejemplo: Office 201
+Para apartamentos: La letra T con el número de la torre (T10) mas la palabra (AP) mas el numero del apartamento 602. Ejemplo: T10 AP602.
+Para casa se escribe la dirección. Ejemplo: Kr 69D St 25-04
 
 ### Assets
 Los bienes están asociados al sitio (_Place_), el nombre del bien y una descripción. Un ejemplo de un bien puede ser un Televisor, computador de escritorio, portátil etc.
