@@ -8,3 +8,23 @@ En este módulo se usará solamente Users.
 En esta parte se crearan los usuarios con la opción +**Add**, Aparecerán _Username_ y _Password_, para finalmente dar clic en Save para guardar. (Esta opción es para datos básicos)
 **Opcional**:
 Se puede hacer el cargue masivo de usuario a través de un Fixtures.
+
+## Event_Manager
+Este modulo controla los eventos generados por los sensores.
+En el administrador podemos crear un tipo de evento, por ejemplo de tipo movimiento o de poder.
+Se le pude asignar un _Name_, _Description_ y una opción de _Is critical_.
+
+## Map
+El módulo Map es uno de los más importantes ya que permite administrar los barrios, sensores, sitios etc. Los cuales veremos a continuación:
+
+### Neighborhoods
+Los barrios
+### Assets
+
+### Places
+
+### Sensor status
+
+### Sensor types
+
+### Sensors
