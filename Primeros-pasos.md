@@ -11,6 +11,7 @@ Para reportar Issues (Bugs) de Domotina puedes entrar a https://github.com/Domot
 2. En la ventana aparece el avatar de la persona logueada, un **titulo** y la **descripción**.
 
 2.1. Como recomendación en el titulo, colocar la Historia de usuario relacionada con el bug, Ej. HU001 Error de Login. (Para ver las HU clic [aquí](http://kunagi-domotina.rhcloud.com/kunagi/#project=fcc91018-a807-4a7b-b49b-1448ffc2f831-1|page=Whiteboard)) La resolución del bug puede tomar unas horas hasta unos cuantos días dependiendo del nivel de complejidad. 
+
 2.2. En la Descripción: Un breve resumen de lo que sucedió y colocar los pasos para replicar el bug, con el usuario que usó.
 
 **Consejo**: 
