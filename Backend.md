@@ -1,3 +1,5 @@
+En esta pagina se mencionan las herramientas y plataformas utilizadas para el desarrollo y el soporte de operación de la aplicación Domotina.
+
 # Heroku
 Se tienen configuradas 3 cuentas para los despliegues en Producción, Pruebas y Desarrollo.
 Desarrollo: https://domotina-dev.herokuapp.com/
