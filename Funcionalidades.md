@@ -14,7 +14,7 @@ Con esto separamos los usuarios (Propietarios de los inmuebles) y los administra
 # Mosaico de inmuebles*(Places) 
 Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento, casa u oficina.
 
-# Ver mapa del inmueble con eventos y alarmas 
+# Mapa del inmueble con eventos y alarmas 
 Cuando se cliquea el en sitio se muestra el mapa del sitio
 
 
