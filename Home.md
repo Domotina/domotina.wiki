@@ -16,7 +16,7 @@ Domotina es una plataforma en Django de gestión de casas inteligentes diseñada
 *(Aplica solo para apartamento, casa u oficina)
 * [Ingreso de eventos (REST)](Eventos-REST)
 * [Usuario de la Central](https://github.com/Domotina/domotina/wiki/Funcionalidades#usuario-de-la-central)
-* Motor de reglas
+* [Motor de reglas](https://github.com/Domotina/domotina/wiki/Funcionalidades#motor-de-reglas)
 
 # [Backend](https://github.com/Domotina/domotina/wiki/Backend)
 * Heroku
