@@ -21,7 +21,7 @@ Cuando se cliquea el en sitio se muestra el mapa del sitio
 *Aplica solo para apartamento, casa u oficina.
 
 # Ingreso de eventos (REST)
-Clic aquí
+Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST)
 
 # Usuario de la Central
 ## Mosaico de opciones
