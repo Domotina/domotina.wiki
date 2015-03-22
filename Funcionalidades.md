@@ -20,6 +20,9 @@ Cuando se cliquea el en sitio se muestra el mapa del sitio
 
 *Aplica solo para apartamento, casa u oficina.
 
+# Ingreso de eventos (REST)
+Clic aquí
+
 # Usuario de la Central
 ## Mosaico de opciones
 * Creación masiva de inmuebles
