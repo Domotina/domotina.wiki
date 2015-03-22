@@ -4,6 +4,7 @@ En esta pagina se mencionan las herramientas y plataformas utilizadas para el de
 Se tienen configuradas 3 cuentas para los despliegues en Producción, Pruebas y Desarrollo.
 Desarrollo: https://domotina-dev.herokuapp.com/
 Pruebas: https://domotina-test.herokuapp.com/
+DevOps: http://domotina-devops.herokuapp.com/
 
 # Travis
 Plataforma de integración continua y despliegue continuo a Heroku.
