@@ -9,5 +9,7 @@ DevOps: http://domotina-devops.herokuapp.com/
 # Travis
 Plataforma de integración continua y despliegue continuo a Heroku.
 
+Para ver en este link [https://travis-ci.org/Domotina/domotina](https://travis-ci.org/Domotina/domotina)
+
 # Github
 Repositorio de código libre, reporte de bugs y manejo de la Wiki del proyecto.
