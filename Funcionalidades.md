@@ -24,3 +24,5 @@ Cuando se cliquea el en sitio se muestra el mapa del sitio
 ## Mosaico de opciones
 * Creación masiva de inmuebles
 * Administración de propietarios
+
+# Motor de reglas
