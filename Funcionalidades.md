@@ -29,3 +29,10 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 * Administración de propietarios
 
 # Motor de reglas
+
+El motor de reglas de Domotina esta diseñado para la definición y control de evento emitidos por lo sensores registrado en la central. Tiene como enfoques la delimitación de los lugar y tiempos en los cuales un sensor puede o no estar, y de igual forma las acciones a tomar por parte del sistema cuando algún evento señala que se ha roto una reglas.
+
+Actualmente, el motor de reglas solo esta limitado para hacer el seguimiento a evento de sensor de valores discretos en un periodos específicos de tiempo. Pero se espero al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
+
+###Funciones actuales:
+* Programación diaria con única acción (En desarrollo).
