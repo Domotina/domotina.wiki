@@ -13,7 +13,6 @@ application/json
 
 Content:
 {
-    "type": 1, 
     "sensor": 30, 
     "pos_x": null, 
     "pos_y": null, 
@@ -21,7 +20,6 @@ Content:
 }
 
 ### Argumentos
-* type: models.ForeignKey(EventType), id del tipo de evento  
 * sensor: models.ForeignKey(Sensor), id del sensor  
 * pos_x: models.IntegerField('x position', blank=True, null=True)  
 * pos_y: models.IntegerField('y position', blank=True, null=True)  
