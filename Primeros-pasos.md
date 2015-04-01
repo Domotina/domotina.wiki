@@ -2,13 +2,24 @@
 Antes que nada se deben verifique que existen datos creados en la base de datos, sino debe crear los usuario y asignarle su apartamento/casa/oficina, bienes, tipos de sensores y sensores. Ver en [Map el orden de configuración](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#map).
 
 ## Como usuario (Propietario del inmueble)
-Debe loguearse con el usuario y contraseña que el administrador le creó, una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico de inmuebles (Place), si no ve ningún sitio, por favor comuníquese con el administrador. 
+Ingrese a la pagina principal y de clic en el boton Login de la parte superior derecha.
+![Login](http://sia1.subirimagenes.net/img/2015/04/01/150401042431661663.png)
+
+Debe loguearse con el usuario y contraseña que el administrador le creó. 
+![login1](http://sia1.subirimagenes.net/img/2015/04/01/150401042439665685.png)
+
+Una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico de inmuebles (Place), si no ve ningún sitio, por favor comuníquese con el administrador.
+
+![login2](http://sia1.subirimagenes.net/img/2015/04/01/15040104354918531.png)
 
 
 **Selección de un sitio**:
 
 
-Una vez seleccionado, se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
+Una vez seleccionado. 
+![place](http://sia1.subirimagenes.net/img/2015/04/01/150401044029506059.png)
+
+Se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
 
 
 **Nota**:
