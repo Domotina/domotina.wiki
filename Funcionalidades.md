@@ -23,6 +23,9 @@ Cuando se cliquea el en sitio se muestra el mapa del sitio
 Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
 ![pop](http://sia1.subirimagenes.net/img/2015/04/08/150408030344144249.png)
 
+## Pisos
+Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, aparecerá unos botones en la parte inferior del mapa que le indican el piso en el que está y cual es el siguiente o anterior.
+![piso](http://sia1.subirimagenes.net/img/2015/04/08/150408030940683000.png)
 *Aplica solo para apartamento, casa u oficina.
 
 # Ingreso de eventos (REST)
