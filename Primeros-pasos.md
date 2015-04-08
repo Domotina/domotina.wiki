@@ -28,6 +28,13 @@ Se mostrará en una nueva página el mapa del sitio que escogió y los diferente
 
 Si ve algún dato erróneo o tiene dudas por favor comuníquese con el administrador.
 
+## Reglas
+Puede crear reglas para la administración de sus pertenencias, haciendo clic en **Rules**, se desplegará una nueva pagina donde le mostrará el listado de las reglas.
+![rule1](http://sim1.subirimagenes.net/img/2015/04/08/150408023650464521.png)
+
+Para crear una nueva regla haga clic en **Create Rule** y se desplegará un formulario donde le pedirá llenar unos datos para esa regla.
+![rule2](http://sim1.subirimagenes.net/img/2015/04/08/150408023651464522.png)
+
 
 ## Como reportar Issues (Bugs)
 Para reportar Issues (Bugs) de Domotina puedes entrar a https://github.com/Domotina/domotina/issues?q=is%3Aopen+is%3Aissue el único requisito es tener una cuenta de GitHub.
