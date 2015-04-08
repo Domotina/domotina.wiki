@@ -26,7 +26,9 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 # Usuario de la Central
 ## Mosaico de opciones
 * Creación masiva de inmuebles
-* Administración de propietarios
+* Administración de propietarios 
+  * Create Owners
+  * File upload
 
 # Motor de reglas
 
