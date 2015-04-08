@@ -2,7 +2,7 @@
 Esta funcionalidad se pude acceder desde las siguientes URLs
 * <https://domotina-test.herokuapp.com/> En la parte superior derechas
 * <https://domotina-test.herokuapp.com/accounts/login/>
-
+![login1](http://sia1.subirimagenes.net/img/2015/04/01/150401042439665685.png)
 
 Login para el administrador:
 * <https://domotina-test.herokuapp.com/admin/>
