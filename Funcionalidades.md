@@ -19,6 +19,10 @@ Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento,
 Cuando se cliquea el en sitio se muestra el mapa del sitio
 ![map](http://sim1.subirimagenes.net/img/2015/04/08/150408012426464473.png)
 
+## PopUp sensor
+Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
+![pop](http://sia1.subirimagenes.net/img/2015/04/08/150408030344144249.png)
+
 *Aplica solo para apartamento, casa u oficina.
 
 # Ingreso de eventos (REST)
