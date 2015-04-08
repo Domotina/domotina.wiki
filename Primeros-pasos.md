@@ -35,6 +35,9 @@ Puede crear reglas para la administración de sus pertenencias, haciendo clic en
 Para crear una nueva regla haga clic en **Create Rule** y se desplegará un formulario donde le pedirá llenar unos datos para esa regla.
 ![rule2](http://sim1.subirimagenes.net/img/2015/04/08/150408023651464522.png)
 
+## Como Usuario de la Central
+Puede utilizar el login del inicio, una vez que se valide las credenciales aparecerá una nueva pagina donde le mostrara la opción de crear usuario propietarios, carga masiva de propietarios y creación masiva de inmuebles.
+![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
 
 ## Como reportar Issues (Bugs)
 Para reportar Issues (Bugs) de Domotina puedes entrar a https://github.com/Domotina/domotina/issues?q=is%3Aopen+is%3Aissue el único requisito es tener una cuenta de GitHub.
