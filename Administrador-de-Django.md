@@ -47,6 +47,10 @@ El sensor depende del bien (_Assets_) creado con anterioridad y un tipo de senso
 En _Current date_ es la fecha y hora que más actual que el sensor reportó algo, si es la primera vez que se pone en funcionamiento se puede colocar la fecha del día.
 ![sensors](http://sim1.subirimagenes.net/img/2015/04/08/150408020437464514.png)
 
+##Rule_Engine
+El motor de reglas se puede configurara para un Sensor y para un cambio de estado dentro de un horario.
+![rule](http://sim1.subirimagenes.net/img/2015/04/08/150408020436464513.png)
+
 ## Código de Referencia para estados del sensor
 * Código 0: Representa Off, No y Unlocked (Para sensores de 2 estados)
 * Código 1: Representa On, Yes y Locked (Para sensores de 2 estados)
