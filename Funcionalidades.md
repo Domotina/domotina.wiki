@@ -27,10 +27,14 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 # Usuario de la Central
 ## Mosaico de opciones
 * Creación masiva de inmuebles
-esta opción el usuario de la central puede crear inmuebles de manera masiva ejemplo la creación de todo un edificio de apartamentos con solo llenar un formulario.
+
+Esta opción el usuario de la central puede crear inmuebles de manera masiva ejemplo la creación de todo un edificio de apartamentos con solo llenar un formulario.
 * Administración de propietarios 
-  * Create Owners
-  * File upload
+  * **Create Owners**: 
+Creación de nuevos propietarios.
+  * **File upload**: 
+Cargue masivo de nuevos propietarios.
+
 ![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
 
 
