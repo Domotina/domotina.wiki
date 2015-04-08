@@ -47,7 +47,7 @@ Cargue masivo de nuevos propietarios.
 # Gestión de Sensores
 
 Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú superior se encuentra la opción:
-![Sensor1](https://drive.google.com/file/d/0Bw6V9OgiVH9jZC1vWWZPdHdCMlE/view?usp=sharing)
+`<iframe src="https://drive.google.com/file/d/0Bw6V9OgiVH9jZC1vWWZPdHdCMlE/preview" width="640" height="480"></iframe>`
 
 # Motor de reglas
 
