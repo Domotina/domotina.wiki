@@ -32,17 +32,21 @@ Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, apa
 Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 
 # Usuario de la Central
+En esta pagina el usuario de la central puede manejar opciones de administración.
+![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
+
 ## Mosaico de opciones
 * Creación masiva de inmuebles
 
 Esta opción el usuario de la central puede crear inmuebles de manera masiva ejemplo la creación de todo un edificio de apartamentos con solo llenar un formulario.
+![mas](http://sim1.subirimagenes.net/img/2015/04/09/150409052400465085.png)
 * Administración de propietarios 
   * **Create Owners**: 
-Creación de nuevos propietarios.
+Creación de nuevos propietarios. ![crea](http://sim1.subirimagenes.net/img/2015/04/09/150409052403465087.png)
   * **File upload**: 
-Cargue masivo de nuevos propietarios.
+Cargue masivo de nuevos propietarios por medio de un archivo cvs. ![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
 
-![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
+
 
 # Gestión de Sensores
 
