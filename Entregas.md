@@ -1,1 +1,8 @@
 # Sprint 2
+
+## Entrega
+* [Usuario de la central](https://github.com/Domotina/domotina/wiki/Funcionalidades#mosaico-de-opciones)
+   * Administración de Propietarios
+   * Creación masiva de inmuebles
+* [Motor de reglas](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#rule_engine) ([Reglas](https://github.com/Domotina/domotina/wiki/Funcionalidades#motor-de-reglas))
+* Ajustes en la interfaz y arreglo de bugs.
