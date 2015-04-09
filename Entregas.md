@@ -6,3 +6,5 @@
    * Creación masiva de inmuebles
 * [Motor de reglas](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#rule_engine) ([Reglas](https://github.com/Domotina/domotina/wiki/Funcionalidades#motor-de-reglas))
 * Ajustes en la interfaz y arreglo de bugs.
+* [Pisos](https://github.com/Domotina/domotina/wiki/Funcionalidades#pisos)
+* [PopUp sensor](https://github.com/Domotina/domotina/wiki/Funcionalidades#popup-sensor)
