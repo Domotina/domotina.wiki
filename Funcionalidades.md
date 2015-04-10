@@ -1,13 +1,17 @@
 # Contenido
-- [Login](login)
-- [Mosaico de inmuebles](mosaico-de-inmuebles)
-- [Mapa de inmueble](mapa-del-inmueble)
-- [PopUps](popups)
-- [Pisos](pisos)
-- [Registro de eventos](registro-de-eventos)
-- [Usuario de la Central](usuario-de-la-central)
-- [Gestión de sensores](gestion-de-sensores)
-- [Motor de reglas](motor-de-reglas)
+- [Login](#login)
+- [Mosaico de inmuebles](#mosaico-de-inmuebles)
+- [Mapa de inmueble](#mapa-del-inmueble)
+  - [PopUps](#popups)
+  - [Pisos](#pisos)
+- [Registro de eventos](#registro-de-eventos)
+- [Usuario de la Central](#usuario-de-la-central)
+  - [Creación masiva de inmuebles](#creaci%C3%B3n-masiva-de-inmuebles)
+  - [Administración de propietarios](#administraci%C3%B3n-de-propietarios)
+    - [Crear usuario por formulario](#crear-usuario-por-formulario)
+    - [Cargar archivo CSV de usuarios](#cargar-archivo-csv-de-usuarios)
+- [Gestión de sensores](#gesti%C3%B3n-de-sensores)
+- [Motor de reglas](#motor-de-reglas)
 
 # Login
 Esta funcionalidad se pude acceder desde las siguientes URLs
@@ -34,7 +38,7 @@ Cuando se cliquea el en sitio se muestra el mapa del sitio se muestra el mapa de
 Al cliquear la opción de **All sensors**, dando clic muestra los tipos de sensor para filtrar.
 ![map2filtro](http://sia1.subirimagenes.net/img/2015/04/11/150411123815261673.png)
 
-## PopUp sensor
+## PopUps
 Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
 ![pop](http://sia1.subirimagenes.net/img/2015/04/08/150408030344144249.png)
 
@@ -50,15 +54,13 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 En esta pagina el usuario de la central puede manejar opciones de administración.
 ![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
 
-## Mosaico de opciones
-* Creación masiva de inmuebles
-
+## Creación masiva de inmuebles
 Esta opción el usuario de la central puede crear inmuebles de manera masiva ejemplo la creación de todo un edificio de apartamentos con solo llenar un formulario.
 ![mas](http://sim1.subirimagenes.net/img/2015/04/09/150409052400465085.png)
-* Administración de propietarios 
-  * **Create Owners**: 
+## Administración de propietarios 
+### Crear usuario por formulario
 Creación de nuevos propietarios. ![crea](http://sim1.subirimagenes.net/img/2015/04/09/150409052403465087.png)
-  * **File upload**: 
+### Cargar archivo CSV de usuarios
 Cargue masivo de nuevos propietarios por medio de un archivo cvs. ![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
 
 # Gestión de Sensores
