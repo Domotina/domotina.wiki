@@ -50,7 +50,14 @@ Cargue masivo de nuevos propietarios por medio de un archivo cvs. ![masive](http
 
 # Gestión de Sensores
 
-Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú superior se encuentra la opción:
+Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú superior se encuentra la opción **Sensors**:
+![sen](http://sia1.subirimagenes.net/img/2015/04/10/150410070901887688.png)
+
+Se listan los sensores que estén asociados al inmueble:
+![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
+
+Para crear un sensor clic en **Create Sensors**, se despliega una nueva ventana con un formulario para la creación:
+![create](http://www.subirimagenes.net/i/150410070900620214.png)
 
 # Motor de reglas
 
