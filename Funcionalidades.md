@@ -1,22 +1,34 @@
+# Contenido
+- [Login](login)
+- [Mosaico de inmuebles](mosaico-de-inmuebles)
+- [Mapa de inmueble](mapa-del-inmueble)
+- [PopUps](popups)
+- [Pisos](pisos)
+- [Registro de eventos](registro-de-eventos)
+- [Usuario de la Central](usuario-de-la-central)
+- [Gestión de sensores](gestion-de-sensores)
+- [Motor de reglas](motor-de-reglas)
+
 # Login
 Esta funcionalidad se pude acceder desde las siguientes URLs
-* <https://domotina-test.herokuapp.com/> En la parte superior derechas
-* <https://domotina-test.herokuapp.com/accounts/login/>
+* <https://domotina.herokuapp.com/> En la parte superior derechas
+* <https://domotina.herokuapp.com/accounts/login/>
+* <https://domotina.herokuapp.com/api-auth/login/>
 ![login1](http://sia1.subirimagenes.net/img/2015/04/01/150401042439665685.png)
 
 Login para el administrador:
 * <https://domotina-test.herokuapp.com/admin/>
 
-
 Con esto separamos los usuarios (Propietarios de los inmuebles) y los administradores de la plataforma, para que accedan a las demás funcionalidades. Se debe llenar las casillas _Username_ y _Password_ con datos validos en caso de tener datos erróneos pasará a una nueva pagina con un mensaje:
 > "Please enter a correct username and password. Note that both fields may be case-sensitive.".
 
-# Mosaico de inmuebles*(Places) 
+# Mosaico de inmuebles
 Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento, casa u oficina.
 ![place](http://sia1.subirimagenes.net/img/2015/04/01/150401044029506059.png)
 
-# Mapa del inmueble con eventos y alarmas 
-Cuando se cliquea el en sitio se muestra el mapa del sitio 
+# Mapa del inmueble
+Cuando se cliquea el en sitio se muestra el mapa del sitio se muestra el mapa del inmueble. En caso de que el inmueble cuente con más de un piso, se puede usar el paginador abajo del mapa para navegarlos. Adicionalmente, se muestra un listado de alarmas y eventos correspondientes al piso seleccionado.
+
 ![map](http://sim1.subirimagenes.net/img/2015/04/08/150408012426464473.png)
 
 Al cliquear la opción de **All sensors**, dando clic muestra los tipos de sensor para filtrar.
@@ -31,7 +43,7 @@ Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, apa
 ![piso](http://sia1.subirimagenes.net/img/2015/04/08/150408030940683000.png)
 *Aplica solo para apartamento, casa u oficina.
 
-# Ingreso de eventos (REST)
+# Registro de eventos
 Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 
 # Usuario de la Central
@@ -49,8 +61,6 @@ Creación de nuevos propietarios. ![crea](http://sim1.subirimagenes.net/img/2015
   * **File upload**: 
 Cargue masivo de nuevos propietarios por medio de un archivo cvs. ![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
 
-
-
 # Gestión de Sensores
 
 Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú superior se encuentra la opción **Sensors**:
@@ -66,7 +76,7 @@ Para crear un sensor clic en **Create Sensors**, se despliega una nueva ventana 
 
 El motor de reglas de Domotina esta diseñado para la definición y control de evento emitidos por lo sensores registrado en la central. Tiene como enfoques la delimitación de los lugar y tiempos en los cuales un sensor puede o no estar, y de igual forma las acciones a tomar por parte del sistema cuando algún evento señala que se ha roto una reglas.
 
-Actualmente, el motor de reglas solo esta limitado para hacer el seguimiento a evento de sensor de valores discretos en un periodos específicos de tiempo. Pero se espero al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
+Actualmente, el motor de reglas esta limitado para hacer el seguimiento a eventos en un periodo específico de tiempo. Pero se espera al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
 ![re](http://sim1.subirimagenes.net/img/2015/04/09/150409052358465084.png)
 
 ###Funciones actuales:
