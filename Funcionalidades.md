@@ -57,7 +57,7 @@ Se listan los sensores que estén asociados al inmueble:
 ![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
 
 Para crear un sensor clic en **Create Sensors**, se despliega una nueva ventana con un formulario para la creación:
-![create](http://www.subirimagenes.net/i/150410070900620214.png)
+![create](http://sia1.subirimagenes.net/img/2015/04/10/150410070900620214.png)
 
 # Motor de reglas
 
