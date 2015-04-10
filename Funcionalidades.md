@@ -16,7 +16,7 @@ Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento,
 ![place](http://sia1.subirimagenes.net/img/2015/04/01/150401044029506059.png)
 
 # Mapa del inmueble con eventos y alarmas 
-Cuando se cliquea el en sitio se muestra el mapa del sitio
+Cuando se cliquea el en sitio se muestra el mapa del sitio y muestra la opción de All sensors, dando clic muestra los tipos de sensor para filtrar.
 ![map](http://sim1.subirimagenes.net/img/2015/04/08/150408012426464473.png)
 
 ## PopUp sensor
