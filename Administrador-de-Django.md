@@ -1,19 +1,26 @@
-# Módulos
+#Tabla de contenido
+- [Módulos](#m%C3%B3dulos)
+  - [Auth](#auth)
+    - [Users](#users)
+  - [Map](#map)
+    - [Neighborhoods](#neighborhoods)
+    - [Places](#places)
+    - [Floors](#floors)
+    - [Sensor types](#sensor-types)
+    - [Sensor status](#sensor-status)
+    - [Sensors](#sensors)
+  - [Rule Engine](#rule-engine)
 
+# Módulos
 ## Auth
 Este módulo es proporcionado por el framework de Django.
 En este módulo se usará solamente Users.
 
-## Users
+### Users
 En esta parte se crearan los usuarios con la opción +**Add**, Aparecerán _Username_ y _Password_, para finalmente dar clic en Save para guardar. (Esta opción es para datos básicos)
 **Opcional**:
-Se puede hacer el cargue masivo de usuario a través de _Fixtures_.
+Se puede hacer la carga masiva de usuarios a través de _Fixtures_.
 ![user](http://sim1.subirimagenes.net/img/2015/04/08/150408020439464517.png)
-
-## Event_Manager(deprecated)
-Este modulo controla los eventos generados por los sensores.
-En el administrador podemos crear un tipo de evento, por ejemplo de tipo movimiento o de poder.
-Se le pude asignar un _Name_, _Description_ y una opción de _Is critical_.
 
 ## Map
 El módulo Map es uno de los más importantes ya que permite administrar los barrios, sensores, sitios etc. Los cuales veremos a continuación:
@@ -47,11 +54,6 @@ El sensor depende del bien (_Assets_) creado con anterioridad y un tipo de senso
 En _Current date_ es la fecha y hora que más actual que el sensor reportó algo, si es la primera vez que se pone en funcionamiento se puede colocar la fecha del día.
 ![sensors](http://sim1.subirimagenes.net/img/2015/04/08/150408020437464514.png)
 
-##Rule_Engine
+## Rule Engine
 El motor de reglas se puede configurara para un Sensor y para un cambio de estado dentro de un horario.
 ![rule](http://sim1.subirimagenes.net/img/2015/04/08/150408020436464513.png)
-
-## Código de Referencia para estados del sensor
-* Código 0: Representa Off, No y Unlocked (Para sensores de 2 estados)
-* Código 1: Representa On, Yes y Locked (Para sensores de 2 estados)
-* Código 2: Por definir. (Para sensores de más de 2 estados)
