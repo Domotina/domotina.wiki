@@ -32,8 +32,7 @@ Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento,
 
 # Mapa del inmueble
 Cuando se cliquea el en sitio se muestra el mapa del sitio se muestra el mapa del inmueble. En caso de que el inmueble cuente con más de un piso, se puede usar el paginador abajo del mapa para navegarlos. Adicionalmente, se muestra un listado de alarmas y eventos correspondientes al piso seleccionado.
-
-![map](http://sim1.subirimagenes.net/img/2015/04/08/150408012426464473.png)
+![map](http://sia1.subirimagenes.net/img/2015/04/11/15041101421886822.png)
 
 Al cliquear la opción de **All sensors**, dando clic muestra los tipos de sensor para filtrar.
 ![map2filtro](http://sia1.subirimagenes.net/img/2015/04/11/150411123815261673.png)
