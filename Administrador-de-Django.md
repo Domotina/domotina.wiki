@@ -49,6 +49,14 @@ Tipos de sensores, esta parte van los tipos de sensor que pueden ser por ejemplo
 El estado del sensor depende del tipo de sensor se selecciona uno pre-existente,el campo _Icon _se coloca la URL del icono que representa ese estado, _Enable_? se chulea y el campo _Status_ toma solamente **UN ESTADO**, ejemplo si el sensor es de tipo _Luz_ entonces solo va a tener 2 estados: encendido y apagado. Entonces lo que se tendría que hacer es colocar en _Type_: Light en _Status_: On, en _Icon_: la URL que represente una imagen de algo encendido, el _Enabled_?: chuleado y el _Ref code_: para este caso seria 1.(Ver más de [Ref code](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#c%C3%B3digo-de-referencia-para-estados-del-sensor))
 ![status](http://sim1.subirimagenes.net/img/2015/04/08/150408020438464515.png)
 
+### Sensores continuos
+En el Administrador se crea una nuevo tipo de sensor, con un nombre disiente y se chequea la variable **IsContinuos?**, y se guarda.
+![secon](http://sia1.subirimagenes.net/img/2015/04/11/150411014216160928.png)
+Ahora se crea un nuevo sensor se le selecciona el tipo de sensor y en **Current value** se coloca un valor positivo mayor a 0.
+![ser](http://sia1.subirimagenes.net/img/2015/04/11/150411014216500071.png)
+En la pagina principal podemos ver el listado de sensores y podemos comparar Current value entre un sensor continuo y uno de 2 estados.
+![sers](http://sia1.subirimagenes.net/img/2015/04/11/150411014216970306.png)
+
 ### Sensors
 El sensor depende del bien (_Assets_) creado con anterioridad y un tipo de sensor (_Sensor type_) pre-existente, se asigna un _Current status id_ con un numero entero, por default es 0, aquí viene la parte de la ubicación del sensor por coordenadas x,y. en el campo _Current X position in map_ y _Current Y position in map_ se digita las coordenadas que van muy de la mano con el mapa como referencia la posición (0,0) es la esquina superior izquierda.
 En _Current date_ es la fecha y hora que más actual que el sensor reportó algo, si es la primera vez que se pone en funcionamiento se puede colocar la fecha del día.
