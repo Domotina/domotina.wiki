@@ -60,7 +60,20 @@ Esta opción el usuario de la central puede crear inmuebles de manera masiva eje
 ### Crear usuario por formulario
 Creación de nuevos propietarios. ![crea](http://sim1.subirimagenes.net/img/2015/04/09/150409052403465087.png)
 ### Cargar archivo CSV de usuarios
-Cargue masivo de nuevos propietarios por medio de un archivo cvs. ![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
+Cargue masivo de nuevos propietarios por medio de un archivo cvs.
+El archivo CSV debe estar conformado por los siguientes campos **SIN ENCABEZADOS**:
+```
+username,firstname,lastname,email
+```
+
+Ejemplo de un archivo CSV:
+```
+afesguerra,andres,esguerra,af.esguerra10@uniandes.edu.co
+cvhernandez,cindy,hernandez,cv.hernandez10@uniandes.edu.co
+lfmendivelso,felipe,mendivelso,lf.mendivelso10@uniandes.edu.co
+jjalarcon,jhonatan,alarcon,jj.alarcon10@uniandes.edu.co
+```
+![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
 
 # Gestión de Sensores
 
