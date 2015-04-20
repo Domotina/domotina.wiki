@@ -32,18 +32,18 @@ Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento,
 
 # Mapa del inmueble
 Cuando se cliquea el en sitio se muestra el mapa del sitio se muestra el mapa del inmueble. En caso de que el inmueble cuente con más de un piso, se puede usar el paginador abajo del mapa para navegarlos. Adicionalmente, se muestra un listado de alarmas y eventos correspondientes al piso seleccionado.
-![map](http://sia1.subirimagenes.net/img/2015/04/11/15041101421886822.png)
+![map](http://sia1.subirimagenes.net/img/2015/04/20/150420054624170799.png)
 
 Al cliquear la opción de **All sensors**, dando clic muestra los tipos de sensor para filtrar.
-![map2filtro](http://sia1.subirimagenes.net/img/2015/04/11/150411123815261673.png)
+![map2filtro](http://sia1.subirimagenes.net/img/2015/04/20/150420054620290427.png)
 
 ## PopUps
 Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
-![pop](http://sia1.subirimagenes.net/img/2015/04/08/150408030344144249.png)
+![pop](http://sia1.subirimagenes.net/img/2015/04/20/150420054614496677.png)
 
 ## Pisos
 Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, aparecerá unos botones en la parte inferior del mapa que le indican el piso en el que está y cual es el siguiente o anterior.
-![piso](http://sia1.subirimagenes.net/img/2015/04/08/150408030940683000.png)
+![piso](http://sia1.subirimagenes.net/img/2015/04/20/150420054611800324.png)
 *Aplica solo para apartamento, casa u oficina.
 
 # Registro de eventos
