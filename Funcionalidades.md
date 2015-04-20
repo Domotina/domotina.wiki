@@ -77,8 +77,8 @@ jjalarcon,jhonatan,alarcon,jj.alarcon10@uniandes.edu.co
 
 # Gestión de Sensores
 
-Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú superior se encuentra la opción **Sensors**:
-![sen](http://sia1.subirimagenes.net/img/2015/04/10/150410070901887688.png)
+Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú lateral se encuentra la opción **Sensors**:
+![sen](http://sia1.subirimagenes.net/img/2015/04/20/150420060156635468.png)
 
 Se listan los sensores que estén asociados al inmueble:
 ![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
