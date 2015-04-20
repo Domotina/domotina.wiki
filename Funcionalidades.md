@@ -51,11 +51,11 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 
 # Usuario de la Central
 En esta pagina el usuario de la central puede manejar opciones de administración.
-![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
+![central](http://sia1.subirimagenes.net/img/2015/04/20/150420055536268553.png)
 
 ## Creación masiva de inmuebles
 Esta opción el usuario de la central puede crear inmuebles de manera masiva ejemplo la creación de todo un edificio de apartamentos con solo llenar un formulario.
-![mas](http://sim1.subirimagenes.net/img/2015/04/09/150409052400465085.png)
+![mas](http://sia1.subirimagenes.net/img/2015/04/20/150420055535389525.png)
 ## Administración de propietarios 
 ### Crear usuario por formulario
 Creación de nuevos propietarios. ![crea](http://sim1.subirimagenes.net/img/2015/04/09/150409052403465087.png)
