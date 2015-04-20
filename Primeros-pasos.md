@@ -17,11 +17,8 @@ Una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico
 **Selección de un sitio**:
 
 
-Una vez seleccionado. 
+Una vez seleccionado se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
 ![place](http://sia1.subirimagenes.net/img/2015/04/20/150420054624170799.png)
-
-Se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
-![map](http://sia1.subirimagenes.net/img/2015/04/11/15041101421886822.png)
 
 
 **Nota**:
@@ -37,7 +34,7 @@ Para crear una nueva regla haga clic en **Create Rule** y se desplegará un form
 
 ## Como Usuario de la Central
 Puede utilizar el login del inicio, una vez que se valide las credenciales aparecerá una nueva pagina donde le mostrara la opción de crear usuario propietarios, carga masiva de propietarios y creación masiva de inmuebles.
-![central](http://sim1.subirimagenes.net/img/2015/04/08/150408022255464520.png)
+![central](http://sia1.subirimagenes.net/img/2015/04/20/150420055536268553.png)
 
 Ver más [opciones](https://github.com/Domotina/domotina/wiki/Funcionalidades#mosaico-de-opciones).
 
