@@ -98,8 +98,12 @@ Actualmente, el motor de reglas esta limitado para hacer el seguimiento a evento
 ![ew](http://sim1.subirimagenes.net/img/2015/04/09/150409052357465083.png)
 
 # Reportes
-En el menú lateral izquierdo se selecciona **Reports**. En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
+Como propietario, en el menú lateral izquierdo se selecciona **Reports**. En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
 ![re](http://sia1.subirimagenes.net/img/2015/04/23/150423065014798685.png)
+
+# Generador de reportes
+Como usuario de la central, en la ventana principal selecciono **Month Report**, para generar reportes mensuales. seleccione el año, mes y edificio para generar el reporte.
+![month](http://sia1.subirimagenes.net/img/2015/04/23/150423070437868141.png)
 
 # Históricos
 En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
