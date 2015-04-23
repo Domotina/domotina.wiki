@@ -98,9 +98,9 @@ Actualmente, el motor de reglas esta limitado para hacer el seguimiento a evento
 ![ew](http://sim1.subirimagenes.net/img/2015/04/09/150409052357465083.png)
 
 # Reportes
-En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
+En el menú lateral izquierdo se selecciona **Reports**. En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
 ![re](http://sia1.subirimagenes.net/img/2015/04/23/150423065014798685.png)
 
 # Históricos
-Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
+En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
 ![hist](http://sia1.subirimagenes.net/img/2015/04/23/150423065018995482.png)
