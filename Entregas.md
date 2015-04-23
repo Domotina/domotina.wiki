@@ -1,3 +1,11 @@
+# Sprint 3
+
+## Entrega
+Historia de Usuario|Narrativa
+:--:|:--
+[Control de histórico de eventos](https://github.com/Domotina/domotina/wiki/Funcionalidades#hist%C3%B3ricos)|Como propietario quiero seleccionar un evento y visualizar el estado de mi inmueble en dicho momento de forma que pueda ver los estados y ubicaciones de los sensores durante el evento con el fin de tener claridad de los movimientos que se presentaron en mi inmueble.
+[Reportes](https://github.com/Domotina/domotina/wiki/Funcionalidades#reportes)|Como usuario de la central, quiero generar el reporte de incidencias ocurridas en el mes de los inmuebles que administro, organizados por inmueble y cantidad de incidencias generadas.
+
 # Sprint 2
 
 ## Entrega
