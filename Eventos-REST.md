@@ -10,10 +10,10 @@ clave: sensor1
 ### Lista de sensores
 `https://[host]/api/sensors/`
 
-### POST nuevo evento
+### PUT nuevo evento
 `https://[host]/api/sensors/[id_sensor]/`
 
-## Ejemplo de un POST para agregar un evento:
+## Ejemplo de un PUT para agregar un evento:
 
 ### Headers
 ```javascript
@@ -25,10 +25,9 @@ clave: sensor1
 ### Cuerpo de la solicitud
 ```javascript
 {
-    "sensor": 30, //ID del sensor que genera el evento
-    "pos_x": null, //Nueva posición en eje X
-    "pos_y": null, //Nueva posición en eje Y
-    "status": null //Nuevo estado del sensor
+    "current_value": 0, 
+    "current_pos_x": 7, 
+    "current_pos_y": 75
 }
 ```
 
