@@ -32,5 +32,6 @@ clave: sensor1
 ```
 
 ## Interpretación del estado
-- Cuando es un sensor con valores discretos: `Event.value == SensorStatus.value`
+Al llegar un nuevo evento el sensor se actualiza para reflejar el nuevo estado
+- Cuando es un sensor con valores discretos: `Sensor.value == SensorStatus.value`
 - Cuando es un sensor continuo `SensorStatus.min_value <= Sensor.current_value <= SensorStatus.max_value`
