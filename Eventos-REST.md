@@ -2,9 +2,16 @@
 La interfaz se usa para ingresar un nuevo evento de un sensor en el sistema.
 
 ## URL de API REST
-Se require haber iniciado sesión y tener permisos para registrar eventos:
+Se require haber iniciado sesión y tener permisos para registrar eventos.  
+En particular se puede logear como:  
+usuario: sensor1  
+clave: sensor1  
 
-`http://[host]/api/sensors/`
+### Lista de sensores
+`https://[host]/api/sensors/`
+
+### POST nuevo evento
+`https://[host]/api/sensors/[id_sensor]/`
 
 ## Ejemplo de un POST para agregar un evento:
 
