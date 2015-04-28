@@ -5,8 +5,8 @@ Historia de Usuario|Narrativa
 :--:|:--
 [Control de histórico de eventos](https://github.com/Domotina/domotina/wiki/Funcionalidades#hist%C3%B3ricos)|Como propietario quiero seleccionar un evento y visualizar el estado de mi inmueble en dicho momento de forma que pueda ver los estados y ubicaciones de los sensores durante el evento con el fin de tener claridad de los movimientos que se presentaron en mi inmueble.
 [Generar reporte mensual de incidencias.](https://github.com/Domotina/domotina/wiki/Funcionalidades#generador-de-reportes)|Como usuario de la central, quiero generar el reporte de incidencias ocurridas en el mes de los inmuebles que administro, organizados por inmueble y cantidad de incidencias generadas.
-Administración de usuarios autorizados |Como propietario quiero delegar funciones de administración a otras personas de forma que puedan revisar el estado de mi inmueble.
-Generar reporte de eventos ocurridos por inmueble |Como propietario quiero a partir del ingreso de un rango de fechas poder generar el reporte de eventos de un inmueble.
+[Administración de usuarios autorizados](https://github.com/Domotina/domotina/wiki/Funcionalidades#administration-delegate-owners) |Como propietario quiero delegar funciones de administración a otras personas de forma que puedan revisar el estado de mi inmueble.
+[Generar reporte de eventos ocurridos por inmueble](https://github.com/Domotina/domotina/wiki/Funcionalidades#reportes) |Como propietario quiero a partir del ingreso de un rango de fechas poder generar el reporte de eventos de un inmueble.
 
 ## Entrega
 Historia de Usuario|Narrativa
