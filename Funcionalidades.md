@@ -49,6 +49,37 @@ Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, apa
 # Registro de eventos
 Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 
+# Gestión de Sensores
+
+Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú lateral se encuentra la opción **Sensors**:
+![sen](http://sia1.subirimagenes.net/img/2015/04/20/150420060156635468.png)
+
+Se listan los sensores que estén asociados al inmueble:
+![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
+
+Para crear un sensor clic en **Create Sensors**, se despliega una nueva ventana con un formulario para la creación:
+![create](http://sia1.subirimagenes.net/img/2015/04/10/150410070900620214.png)
+
+# Motor de reglas
+
+El motor de reglas de Domotina esta diseñado para la definición y control de evento emitidos por lo sensores registrado en la central. Tiene como enfoques la delimitación de los lugar y tiempos en los cuales un sensor puede o no estar, y de igual forma las acciones a tomar por parte del sistema cuando algún evento señala que se ha roto una reglas.
+
+Actualmente, el motor de reglas esta limitado para hacer el seguimiento a eventos en un periodo específico de tiempo. Pero se espera al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
+![re](http://sim1.subirimagenes.net/img/2015/04/09/150409052358465084.png)
+
+#Funciones actuales:
+* Programación diaria con única acción.
+![ew](http://sim1.subirimagenes.net/img/2015/04/09/150409052357465083.png)
+
+## Reportes
+Como propietario, en el menú lateral izquierdo se selecciona **Reports**. En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
+![re](http://sia1.subirimagenes.net/img/2015/04/23/150423065014798685.png)
+
+
+## Históricos
+En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
+![hist](http://sia1.subirimagenes.net/img/2015/04/23/150423065018995482.png)
+
 # Usuario de la Central
 En esta pagina el usuario de la central puede manejar opciones de administración.
 ![central](http://sia1.subirimagenes.net/img/2015/04/20/150420055536268553.png)
@@ -75,36 +106,16 @@ jjalarcon,jhonatan,alarcon,jj.alarcon10@uniandes.edu.co
 ```
 ![masive](http://sim1.subirimagenes.net/img/2015/04/09/150409052402465086.png)
 
-# Gestión de Sensores
-
-Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú lateral se encuentra la opción **Sensors**:
-![sen](http://sia1.subirimagenes.net/img/2015/04/20/150420060156635468.png)
-
-Se listan los sensores que estén asociados al inmueble:
-![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
-
-Para crear un sensor clic en **Create Sensors**, se despliega una nueva ventana con un formulario para la creación:
-![create](http://sia1.subirimagenes.net/img/2015/04/10/150410070900620214.png)
-
-# Motor de reglas
-
-El motor de reglas de Domotina esta diseñado para la definición y control de evento emitidos por lo sensores registrado en la central. Tiene como enfoques la delimitación de los lugar y tiempos en los cuales un sensor puede o no estar, y de igual forma las acciones a tomar por parte del sistema cuando algún evento señala que se ha roto una reglas.
-
-Actualmente, el motor de reglas esta limitado para hacer el seguimiento a eventos en un periodo específico de tiempo. Pero se espera al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
-![re](http://sim1.subirimagenes.net/img/2015/04/09/150409052358465084.png)
-
-###Funciones actuales:
-* Programación diaria con única acción.
-![ew](http://sim1.subirimagenes.net/img/2015/04/09/150409052357465083.png)
-
-# Reportes
-Como propietario, en el menú lateral izquierdo se selecciona **Reports**. En esta pagina se pude seleccionar un rango de fechas y seleccionar un tipo de salida ya sea pdf o por pantalla.
-![re](http://sia1.subirimagenes.net/img/2015/04/23/150423065014798685.png)
-
-# Generador de reportes
+## Generador de reportes
 Como usuario de la central, en la ventana principal selecciono **Month Report**, para generar reportes mensuales. seleccione el año, mes y edificio para generar el reporte.
 ![month](http://sia1.subirimagenes.net/img/2015/04/23/150423070437868141.png)
 
-# Históricos
-En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
-![hist](http://sia1.subirimagenes.net/img/2015/04/23/150423065018995482.png)
+## Buildings/Urbanizations
+Administra los Edificios y Urbanizaciones, se pueden editar los campos nombre, Dirección y Tipo.
+![buil](http://sia1.subirimagenes.net/img/2015/04/28/150428074320603700.png)
+Para la creación de una urbanización/edificio se cliquea Create Buildings/Urbanizations y se despliega un formulario.
+![bui](http://sia1.subirimagenes.net/img/2015/04/28/150428074321763215.png)
+
+## Administration Delegate Owners
+En este modulo se contempla la creación de los Delegados, con sus respectivos datos y asignación de permisos por propietario e inmueble.
+![delegate](http://sia1.subirimagenes.net/img/2015/04/28/150428074322565604.png)
