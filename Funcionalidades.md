@@ -20,7 +20,20 @@ Esta funcionalidad se pude acceder desde las siguientes URLs
 * <https://domotina.herokuapp.com/api-auth/login/>
 ![login1](http://sia1.subirimagenes.net/img/2015/04/01/150401042439665685.png)
 
-Login para el administrador:
+## Usuario y contraseñas
+Usuario: domotina pass: domotina tiene un delegado asignado
+
+Otros usuarios:
+
+Usuario: user pass: user 
+
+Usuario delegado: buildersmart pass: buildersmart
+
+Usuario: djimenez pass: domotina
+
+Usuario: kaos pass: DOMOTINA123 (Tiene un inmueble de 2 pisos)
+
+##Login para el administrador:
 * <https://domotina-test.herokuapp.com/admin/>
 
 Con esto separamos los usuarios (Propietarios de los inmuebles) y los administradores de la plataforma, para que accedan a las demás funcionalidades. Se debe llenar las casillas _Username_ y _Password_ con datos validos en caso de tener datos erróneos pasará a una nueva pagina con un mensaje:
