@@ -80,7 +80,6 @@ El motor de reglas de Domotina esta diseñado para la definición y control de e
 Actualmente, el motor de reglas esta limitado para hacer el seguimiento a eventos en un periodo específico de tiempo. Pero se espera al finalizar el desarrollo, hacer configuración por lugares y pisos del inmuebles, cronogramas por día, semana, mes y fecha especificas y de ser posibles, reglas globales para todo el inmueble.
 ![re](http://sim1.subirimagenes.net/img/2015/04/09/150409052358465084.png)
 
-#Funciones actuales:
 * Programación diaria con única acción.
 ![ew](http://sim1.subirimagenes.net/img/2015/04/09/150409052357465083.png)
 
@@ -92,6 +91,12 @@ Como propietario, en el menú lateral izquierdo se selecciona **Reports**. En es
 ## Históricos
 En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
 ![hist](http://sim1.subirimagenes.net/img/2015/05/02/150502104006478280.png)
+
+## Delegados
+En el menú lateral izquierdo se selecciona **Delegate**. En esta pagina aparece el listado de Delegados que tiene asignado a ese inmueble y una acción posible que es **EDITAR PERMISOS**.
+![de1](http://sim1.subirimagenes.net/img/2015/05/02/150502103959478279.png)
+Al Acceder a Editar se muestra la lista de permisos que tiene actualmente, puede habilitar o deshabilitar los permisos que desee. (Advertencia: algunos permisos restringuen accesos por encima de otros.)
+![de](http://sim1.subirimagenes.net/img/2015/05/02/150502103957478278.png)
 
 # Usuario de la Central
 En esta pagina el usuario de la central puede manejar opciones de administración.
