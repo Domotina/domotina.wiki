@@ -9,7 +9,7 @@ Usuario: user pass: user
 
 Usuario delegado: buildersmart pass: buildersmart
 
-Usuario: djimenz pass: domotina
+Usuario: djimenez pass: domotina
 
 Historia de Usuario|Narrativa
 :--:|:--
