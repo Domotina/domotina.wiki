@@ -78,7 +78,7 @@ Como propietario, en el menú lateral izquierdo se selecciona **Reports**. En es
 
 ## Históricos
 En el menú lateral izquierdo se selecciona **History**. Esta pagina maneja los eventos históricos del inmueble se pude filtrar por pisos, fecha y hora.
-![hist](http://sia1.subirimagenes.net/img/2015/04/23/150423065018995482.png)
+![hist](http://sim1.subirimagenes.net/img/2015/05/02/150502104006478280.png)
 
 # Usuario de la Central
 En esta pagina el usuario de la central puede manejar opciones de administración.
@@ -117,5 +117,8 @@ Para la creación de una urbanización/edificio se cliquea Create Buildings/Urba
 ![bui](http://sia1.subirimagenes.net/img/2015/04/28/150428074321763215.png)
 
 ## Administration Delegate Owners
-En este modulo se contempla la creación de los Delegados, con sus respectivos datos y asignación de permisos por propietario e inmueble.
-![delegate](http://sia1.subirimagenes.net/img/2015/04/28/150428074322565604.png)
+En este modulo se contempla la creación de los Delegados, con sus respectivos datos y asignación de permisos por propietario e inmueble, por defecto solo tiene marcado el permiso _**View property**_, ya que sin este permiso por más que tenga los otros permisos activos no podrá entrar a la vista principal.
+![delegate](http://sim1.subirimagenes.net/img/2015/05/02/150502103949478276.png)
+
+Debe seleccionarse un propietario para que se despliegue un menú con sus inmuebles.
+![dele2](http://sim1.subirimagenes.net/img/2015/05/02/150502103947478275.png)
