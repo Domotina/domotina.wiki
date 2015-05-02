@@ -52,11 +52,11 @@ Al cliquear la opción de **All sensors**, dando clic muestra los tipos de senso
 
 ## PopUps
 Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
-![pop](http://sia1.subirimagenes.net/img/2015/04/20/150420054614496677.png)
+![pop](http://sim1.subirimagenes.net/img/2015/05/02/150502110402478303.png)
 
 ## Pisos
 Cuando un inmueble tenga pisos por ejemplo una casa o un apartamento duplex, aparecerá unos botones en la parte inferior del mapa que le indican el piso en el que está y cual es el siguiente o anterior.
-![piso](http://sia1.subirimagenes.net/img/2015/04/20/150420054611800324.png)
+![piso](http://sim1.subirimagenes.net/img/2015/05/02/150502110519478305.png)
 *Aplica solo para apartamento, casa u oficina.
 
 # Registro de eventos
