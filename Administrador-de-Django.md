@@ -65,3 +65,7 @@ En _Current date_ es la fecha y hora que más actual que el sensor reportó algo
 ## Rule Engine
 El motor de reglas se puede configurara para un Sensor y para un cambio de estado dentro de un horario.
 ![rule](http://sim1.subirimagenes.net/img/2015/04/08/150408020436464513.png)
+
+## Delegate
+En este modulo se pude asignar un inmueble a un delegado, este debe estar en el Grupo de Delegados.
+![deleadmin](http://sim1.subirimagenes.net/img/2015/05/02/150502111102478314.png)
