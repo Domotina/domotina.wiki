@@ -45,10 +45,10 @@ Una vez logueado aparecen los sitios registrados del usuario ya sea apartamento,
 
 # Mapa del inmueble
 Cuando se cliquea el en sitio se muestra el mapa del sitio se muestra el mapa del inmueble. En caso de que el inmueble cuente con más de un piso, se puede usar el paginador abajo del mapa para navegarlos. Adicionalmente, se muestra un listado de alarmas y eventos correspondientes al piso seleccionado.
-![map](http://sia1.subirimagenes.net/img/2015/04/20/150420054624170799.png)
+![map](http://sim1.subirimagenes.net/img/2015/05/02/150502105358478295.png)
 
 Al cliquear la opción de **All sensors**, dando clic muestra los tipos de sensor para filtrar.
-![map2filtro](http://sia1.subirimagenes.net/img/2015/04/20/150420054620290427.png)
+![map2filtro](http://sim1.subirimagenes.net/img/2015/05/02/150502105608478297.png)
 
 ## PopUps
 Cuando se cliquea un sensor en el mapa este muestra la información que lo contiene.
@@ -65,7 +65,7 @@ Clic [aquí](https://github.com/Domotina/domotina/wiki/Eventos-REST).
 # Gestión de Sensores
 
 Domotina desde la administración del inmueble cuenta con la opción de configurar los sensores que se encuentran en las zonas de la oficina u hogar. En el menú lateral se encuentra la opción **Sensors**:
-![sen](http://sia1.subirimagenes.net/img/2015/04/20/150420060156635468.png)
+![sen](http://sim1.subirimagenes.net/img/2015/05/02/150502104838478289.png)
 
 Se listan los sensores que estén asociados al inmueble:
 ![list](http://sia1.subirimagenes.net/img/2015/04/10/150410070859510056.png)
