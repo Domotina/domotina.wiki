@@ -18,7 +18,7 @@ Una vez se se autentique correctamente, puede verificar sus sitios en el Mosaico
 
 
 Una vez seleccionado se mostrará en una nueva página el mapa del sitio que escogió y los diferentes sensores que tiene activo, también en la parte derecha encontrará el top de las últimas Alarmas y en la parte inferior del mapa el top de los últimos eventos de sus bienes. En caso de generarse una alarma se le notificará vía Email.
-![place](http://sia1.subirimagenes.net/img/2015/04/20/150420054624170799.png)
+![place](https://camo.githubusercontent.com/a39425b8d978872f4acae23c0eaa1bf2b46e5026/687474703a2f2f73696d312e7375626972696d6167656e65732e6e65742f696d672f323031352f30352f30322f3135303530323130353335383437383239352e706e67)
 
 
 **Nota**:
