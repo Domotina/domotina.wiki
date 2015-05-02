@@ -2,8 +2,11 @@
 
 ## Entrega 4
 Usuario: domotina pass: domotina tiene un delegado asignado
+
 Otros usuarios:
+
 Usuario: user pass: user 
+
 Usuario delegado: buildersmart pass: buildersmart
 
 Historia de Usuario|Narrativa
