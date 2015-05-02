@@ -11,6 +11,8 @@ Usuario delegado: buildersmart pass: buildersmart
 
 Usuario: djimenez pass: domotina
 
+Usuario: kaos pass: DOMOTINA123 (Tiene un inmueble de 2 pisos)
+
 Historia de Usuario|Narrativa
 :--:|:--
 [Control de histórico de eventos](https://github.com/Domotina/domotina/wiki/Funcionalidades#hist%C3%B3ricos)|Como propietario quiero seleccionar un evento y visualizar el estado de mi inmueble en dicho momento de forma que pueda ver los estados y ubicaciones de los sensores durante el evento con el fin de tener claridad de los movimientos que se presentaron en mi inmueble.
