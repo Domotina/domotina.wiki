@@ -98,6 +98,10 @@ En el menú lateral izquierdo se selecciona **Delegate**. En esta pagina aparece
 Al Acceder a Editar se muestra la lista de permisos que tiene actualmente, puede habilitar o deshabilitar los permisos que desee. (Advertencia: algunos permisos restringuen accesos por encima de otros.)
 ![de](http://sim1.subirimagenes.net/img/2015/05/02/150502103957478278.png)
 
+## Segmentación del mapa
+Esta herramienta es disponible desde que se inicia el mapa en el inmueble, aparece una lupa sobre el mapa en el cual se puede hacer clic o pasa por encima el puntero de Mouse para que acerque la imagen.
+![seg](http://oi62.tinypic.com/1z3wewx.jpg)
+
 # Usuario de la Central
 En esta pagina el usuario de la central puede manejar opciones de administración.
 ![central](http://sia1.subirimagenes.net/img/2015/04/20/150420055536268553.png)
@@ -130,9 +134,9 @@ Como usuario de la central, en la ventana principal selecciono **Month Report**,
 
 ## Buildings/Urbanizations
 Administra los Edificios y Urbanizaciones, se pueden editar los campos nombre, Dirección y Tipo.
-![buil](http://sia1.subirimagenes.net/img/2015/04/28/150428074320603700.png)
-Para la creación de una urbanización/edificio se cliquea Create Buildings/Urbanizations y se despliega un formulario.
-![bui](http://sia1.subirimagenes.net/img/2015/04/28/150428074321763215.png)
+![buil](http://oi61.tinypic.com/avsy8i.jpg)
+Para la creación de una urbanización/edificio se cliquea Create Buildings/Urbanizations y se despliega un formulario, solo se llena el nombre y el tipo de barrio.
+![bui](http://oi59.tinypic.com/5ciwz8.jpg)
 
 ## Administration Delegate Owners
 En este modulo se contempla la creación de los Delegados, con sus respectivos datos y asignación de permisos por propietario e inmueble, por defecto solo tiene marcado el permiso _**View property**_, ya que sin este permiso por más que tenga los otros permisos activos no podrá entrar a la vista principal.
