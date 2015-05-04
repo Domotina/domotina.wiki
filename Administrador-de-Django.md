@@ -68,4 +68,5 @@ El motor de reglas se puede configurara para un Sensor y para un cambio de estad
 
 ## Delegate
 En este modulo se pude asignar un inmueble a un delegado, este debe estar en el Grupo de Delegados.
+
 ![deleadmin](http://sim1.subirimagenes.net/img/2015/05/02/150502111102478314.png)
