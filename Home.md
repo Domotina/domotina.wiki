@@ -11,15 +11,24 @@ Domotina es una plataforma en Django de gestión de casas inteligentes diseñada
 * [Código de Referencia para estados del sensor](https://github.com/Domotina/domotina/wiki/Administrador-de-Django#c%C3%B3digo-de-referencia-para-estados-del-sensor)
 
 # [Funcionalidades](https://github.com/Domotina/domotina/wiki/Funcionalidades)
-* Login
-* Mosaico de inmuebles* (Places) 
-* Mapa del inmueble con eventos y alarmas
-*(Aplica solo para apartamento, casa u oficina)
-  * PopUp sensor
-  * Pisos
+* [Login](#login)
+* [Mosaico de inmuebles](#mosaico-de-inmuebles)
+* [Mapa de inmueble](#mapa-del-inmueble)
+  * [PopUps](#popups)
+  * [Pisos](#pisos)
 * [Ingreso de eventos (REST)](Eventos-REST)
-* [Usuario de la Central](https://github.com/Domotina/domotina/wiki/Funcionalidades#usuario-de-la-central)
+* [Gestión de Sensores](https://github.com/Domotina/domotina/wiki/Funcionalidades#gesti%C3%B3n-de-sensores)
 * [Motor de reglas](https://github.com/Domotina/domotina/wiki/Funcionalidades#motor-de-reglas)
+* [Reportes](https://github.com/Domotina/domotina/wiki/Funcionalidades#reportes)
+* [Históricos](https://github.com/Domotina/domotina/wiki/Funcionalidades#hist%C3%B3ricos)
+* [Delegados](https://github.com/Domotina/domotina/wiki/Funcionalidades#delegados)
+* [Segmentar el mapa](https://github.com/Domotina/domotina/wiki/Funcionalidades#segmentaci%C3%B3n-del-mapa)
+* [Usuario de la Central](https://github.com/Domotina/domotina/wiki/Funcionalidades#usuario-de-la-central)
+* [Creación masiva de inmuebles](https://github.com/Domotina/domotina/wiki/Funcionalidades#creaci%C3%B3n-masiva-de-inmuebles)
+* [Administración de propietarios](https://github.com/Domotina/domotina/wiki/Funcionalidades#administraci%C3%B3n-de-propietarios)
+* [Generador de Reportes](https://github.com/Domotina/domotina/wiki/Funcionalidades#generador-de-reportes)
+* [Administration Delegate Owners](https://github.com/Domotina/domotina/wiki/Funcionalidades#buildingsurbanizations)
+
 
 # [Backend](https://github.com/Domotina/domotina/wiki/Backend)
 * Heroku
