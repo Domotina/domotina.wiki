@@ -19,7 +19,7 @@ Historia de Usuario|Narrativa
 [Generar reporte mensual de incidencias.](https://github.com/Domotina/domotina/wiki/Funcionalidades#generador-de-reportes)|Como usuario de la central, quiero generar el reporte de incidencias ocurridas en el mes de los inmuebles que administro, organizados por inmueble y cantidad de incidencias generadas.
 [Administración de usuarios autorizados](https://github.com/Domotina/domotina/wiki/Funcionalidades#administration-delegate-owners) |Como propietario quiero delegar funciones de administración a otras personas de forma que puedan revisar el estado de mi inmueble.
 [Generar reporte de eventos ocurridos por inmueble](https://github.com/Domotina/domotina/wiki/Funcionalidades#reportes) |Como propietario quiero a partir del ingreso de un rango de fechas poder generar el reporte de eventos de un inmueble.
-Segmentar mapa |Como propietario quiero ver el mapa de mi inmueble por zonas de forma que a través de una ampliación en el mapa pueda ver únicamente la zona de mi interés y los sensores ubicados en dicha área.
+[Segmentar mapa](https://github.com/Domotina/domotina/wiki/Funcionalidades#segmentaci%C3%B3n-del-mapa) |Como propietario quiero ver el mapa de mi inmueble por zonas de forma que a través de una ampliación en el mapa pueda ver únicamente la zona de mi interés y los sensores ubicados en dicha área.
 
 ## Entrega 4
 Usuario: domotina pass: domotina tiene un delegado asignado
